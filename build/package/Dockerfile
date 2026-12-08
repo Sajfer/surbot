@@ -15,7 +15,7 @@ FROM alpine:3.25 AS runner
 # current; Renovate bumps it (renovate.json). deno is the JavaScript runtime
 # yt-dlp needs for YouTube.
 # renovate: datasource=github-releases depName=yt-dlp/yt-dlp
-ARG YTDLP_VERSION=2026.11.23
+ARG YTDLP_VERSION=2026.12.06
 
 RUN apk add --no-cache ffmpeg python3 deno && \
   apk add --no-cache --virtual .fetch curl && \
