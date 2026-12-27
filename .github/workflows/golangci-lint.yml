@@ -22,7 +22,7 @@ jobs:
         with:
           # Pinned so a new golangci-lint release cannot fail CI on its own;
           # keep in step with .pre-commit-config.yaml.
-          version: v2.15.0
+          version: v2.16.0
 
           # Optional: working directory, useful for monorepos
           # working-directory: somedir
